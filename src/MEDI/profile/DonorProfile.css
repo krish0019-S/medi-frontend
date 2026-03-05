@@ -1,0 +1,123 @@
+.donor-profile-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e0e7ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.donor-profile-form {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+  padding: 2.5rem 2rem;
+  border: 1.5px solid #7c3aed;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.donor-profile-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3730a3;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.donor-profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.donor-profile-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.donor-profile-input,
+.donor-profile-select {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 1.5px solid #7c3aed;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background: #f9fafb;
+  transition: border 0.2s;
+}
+.donor-profile-input:focus,
+.donor-profile-select:focus {
+  outline: none;
+  border-color: #6366f1;
+  background: #fff;
+}
+
+.donor-profile-img-preview {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border: 1.5px solid #7c3aed;
+  border-radius: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #f3f4f6;
+}
+
+.donor-profile-file-input {
+  display: block;
+  width: 100%;
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.donor-profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.donor-profile-btn {
+  background: #a78bfa;
+  color: #3730a3;
+  font-weight: 600;
+  padding: 0.7rem 2.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+}
+.donor-profile-btn:hover {
+  background: #7c3aed;
+  color: #fff;
+}
+
+.donor-profile-search-row {
+  display: grid;
+  grid-template-columns: 2fr 0.7fr;
+  gap: 1rem;
+  align-items: end;
+}
+
+@media (max-width: 800px) {
+  .donor-profile-form {
+    padding: 1.5rem 0.5rem;
+  }
+  .donor-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .donor-profile-search-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+} 

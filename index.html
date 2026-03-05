@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon"  type="image/png" href="/medi-logo.png" />
+    <meta name="viewport"  content="width=device-width, initial-scale=1.0" />
+    <title>Medi Linker</title>
+    <link rel="stylesheet" href="/loader.css" />
+  </head>
+  <body>
+    <div id="app-loader" class="app-loader" role="status" aria-live="polite" aria-busy="true">
+      <div class="app-loader__inner">
+        <img src="/medi-logo.png" alt="Medi Linker logo" class="app-loader__logo" />
+        <div class="app-loader__ring" aria-hidden="true"></div>
+        <div class="app-loader__text">Loading Medi Linker</div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html> 

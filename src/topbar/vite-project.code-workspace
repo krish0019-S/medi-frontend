@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../mediserver-mvc"
+		}
+	],
+	"settings": {}
+}
